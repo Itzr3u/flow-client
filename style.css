@@ -122,3 +122,11 @@ footer p{margin-top:12px}
   .bench{grid-template-columns:1fr;padding:32px 22px 24px}
   .bgain{justify-self:center}
 }
+
+.dlbox .smallnote{font-size:13px;color:var(--dim);max-width:34em;margin:22px auto 0;line-height:1.55}
+
+.airw{font-weight:500;color:var(--dim);margin-left:.25em}
+.early{display:flex;flex-direction:column;gap:3px;max-width:560px;margin:22px auto 0;padding:14px 18px;border-radius:16px;text-align:left;font-size:14.5px;line-height:1.55;color:var(--ink,#11151f);background:linear-gradient(180deg,#fff4dc,#fffaf0);border:1px solid #f0c778;box-shadow:0 14px 34px -22px rgba(185,122,18,.5),inset 0 1px 0 #fff}
+.early>b{font-size:11.5px;font-weight:800;letter-spacing:.16em;color:#b97a12}
+.early span b{font-weight:800}
+.hero .early{margin-bottom:6px}
