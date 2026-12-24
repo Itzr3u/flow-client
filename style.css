@@ -132,3 +132,5 @@ footer p{margin-top:12px}
 .hero .early{margin-bottom:6px}
 
 .vpill{display:inline-block;vertical-align:middle;margin-left:8px;padding:2px 10px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:#eaf0ff;border:1px solid #c9d8ff}
+.brand{white-space:nowrap}
+@media(max-width:520px){nav a:not(.navbtn){display:none}.brand{font-size:16px;gap:9px}.vpill{margin-left:4px}}
