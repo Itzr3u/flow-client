@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flow Client | A Minecraft launcher built for performance</title>
+<meta name="description" content="Flow Client is a free Minecraft launcher that tunes your game every time you launch it and measures your FPS before and after, so you can see what changed.">
+<meta property="og:title" content="Flow Client">
+<meta property="og:description" content="A Minecraft launcher that tunes your game and shows you the difference.">
+<link rel="icon" type="image/png" href="flowmark.png">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="index.html"><span class="logo"><img src="flowmark.png" alt=""></span>Flow Client</a>
+  <nav><a href="#performance">Performance</a><a href="#features">Features</a><a href="#signin">Sign-in</a><a class="navbtn" href="#download">Download</a></nav>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <p class="eyebrow">Flow Client for Windows</p>
+    <h1>Play Minecraft with more FPS.</h1>
+    <p class="lede">Flow is a Minecraft launcher that tunes your game every time you launch it, then measures the result so you can see what changed.</p>
+    <div class="cta">
+      <a class="btn primary off" href="#download" aria-disabled="true">Download for Windows <small>coming soon</small></a>
+      <a class="btn" href="#performance">How it works</a>
+    </div>
+    <p class="fine">Free. Windows 10 and 11.</p>
+    <figure class="shot hero-shot rv"><img src="img/app-home.jpg" alt="The Flow Client home screen" width="2560" height="1600"></figure>
+  </section>
+
+  <section id="performance" class="wrap split">
+    <div class="rv">
+      <h2>Faster before you press Play</h2>
+      <p>Every launch, Flow sets the things that decide how smooth Minecraft feels. None of it needs mods, and you can switch any of it off.</p>
+      <ul class="plain">
+        <li><b>Memory and Java.</b> The right amount of RAM and Java flags chosen to cut stutter.</li>
+        <li><b>Game options.</b> Clouds, entity shadows and the frame cap are set for speed.</li>
+        <li><b>Windows.</b> Minecraft is sent to your fast graphics card and given CPU priority.</li>
+      </ul>
+    </div>
+    <div class="rv">
+      <h2>Then see the difference</h2>
+      <p>On a Fabric 26.2 instance, one click installs a small set of free performance mods from Modrinth: Sodium, Lithium, FerriteCore, Entity Culling, More Culling, BadOptimizations, ImmediatelyFast, Ixeris and Sodium Extra.</p>
+      <p>Run the benchmark and Flow plays your own world twice, with and without them, and shows both results side by side.</p>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="bench rv"><div class="bcol"><span>Without the pack</span><b>345</b><em>FPS average</em><small>232 FPS 1% low</small></div><div class="bgain">+9%</div><div class="bcol hi"><span>With the Flow pack</span><b>375</b><em>FPS average</em><small>258 FPS 1% low</small></div><p>A real result from our test PC, measured by Flow inside the game. That PC was already running well, and results change from PC to PC and scene to scene, which is why Flow measures yours.</p></div>
+  </section>
+
+  <section id="features" class="wrap">
+    <h2 class="rv">What else is in it</h2>
+    <dl class="list rv">
+      <div><dt>Every version</dt><dd>Install any Minecraft release or snapshot from Mojang's own list.</dd></div>
+      <div><dt>Fabric and Quilt</dt><dd>Each instance has its own version, loader and mods, so one setup never breaks another.</dd></div>
+      <div><dt>Mods from Modrinth</dt><dd>Search inside the app. Required dependencies are added for you.</dd></div>
+      <div><dt>Import your packs</dt><dd>Bring in .mrpack files or an existing Modrinth App instance.</dd></div>
+      <div><dt>Skins in 3D</dt><dd>Spin your skin, watch it walk, import any skin file, and put it on your account.</dd></div>
+      <div><dt>Light and dark</dt><dd>Switch with one click, or follow Windows.</dd></div>
+      <div><dt>The Flow tag</dt><dd>Your Flow emblem next to your name in game. One switch turns it off.</dd></div>
+    </dl>
+  </section>
+
+  <section class="wrap duo">
+    <figure class="shot rv"><img src="img/app-home.jpg" alt="Flow in dark mode" width="2560" height="1600" loading="lazy"><figcaption>Dark</figcaption></figure>
+    <figure class="shot rv"><img src="img/app-home-light.jpg" alt="Flow in light mode" width="2560" height="1600" loading="lazy"><figcaption>Light</figcaption></figure>
+  </section>
+
+  <section id="signin" class="wrap narrow">
+    <h2 class="rv">Signing in</h2>
+    <ol class="steps rv">
+      <li>Click <b>Sign in with Microsoft</b> in Flow. Your browser opens Microsoft's own page.</li>
+      <li>You type your password on Microsoft's page, never in Flow.</li>
+      <li>Microsoft sends you back, and Flow checks you own Minecraft: Java Edition.</li>
+      <li>Your sign-in is stored encrypted on your PC, so next time it is one click.</li>
+    </ol>
+    <p class="fine">No Microsoft account? Offline mode lets you play singleplayer and join servers that allow offline players. Offline accounts can't wear a skin in game.</p>
+  </section>
+
+  <section id="download" class="wrap narrow dlbox rv">
+    <h2>Get Flow</h2>
+    <p>Flow is in early access. The Windows download will be posted here, with macOS after.</p>
+    <div class="cta"><span class="btn primary off">Windows <small>coming soon</small></span><span class="btn off">macOS <small>later</small></span></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="xmas">Happy holidays from Flow. Thanks for playing with us this year.</p>
+    <p><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a></p>
+    <p class="legal">Flow Client is not made by or affiliated with Mojang Studios, Microsoft or Minecraft. Minecraft is a trademark of Mojang Studios.</p>
+  </div>
+</footer>
+<script src="snow.js" defer></script>
+</body>
+</html>
