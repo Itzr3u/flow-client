@@ -11,7 +11,7 @@
     var dt=Math.min(40,t-last)/16.7;last=t;c.clearRect(0,0,W,H);
     for(var i=0;i<F.length;i++){var f=F[i];f.y+=f.v*dt;f.s+=.012*dt;f.x+=Math.sin(f.s)*.35*dt;
       if(f.y>H+6){f.y=-6;f.x=Math.random()*W}
-      c.beginPath();c.fillStyle='rgba(110,140,220,'+(f.a*.55)+')';c.arc(f.x,f.y,f.r,0,6.283);c.fill()}
+      c.beginPath();c.fillStyle='rgba(225,110,130,'+(f.a*.55)+')';c.arc(f.x,f.y,f.r,0,6.283);c.fill()}
     requestAnimationFrame(tick);
   }
   requestAnimationFrame(tick);
