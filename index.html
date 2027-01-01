@@ -7,13 +7,17 @@
 <meta name="description" content="Flow Client is a free Minecraft launcher that tunes your game every time you launch it and measures your FPS before and after, so you can see what changed.">
 <meta property="og:title" content="Flow Client">
 <meta property="og:description" content="A Minecraft launcher that tunes your game and shows you the difference.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://itzr3u.github.io/flow-client/img/app-home.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fbf5f3">
 <link rel="icon" type="image/png" href="flowmark.png">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.className='js'</script>
 </head>
 <body>
 <header class="wrap">
-  <a class="brand" href="index.html"><span class="logo"><img src="flowmark.png" alt=""></span>Flow Client <span class="vpill">Air</span></a>
+  <a class="brand" href="./"><span class="logo"><img src="flowmark.png" alt=""></span>Flow Client <span class="vpill">Air</span></a>
   <nav><a href="#performance">Performance</a><a href="#features">Features</a><a href="#signin">Sign-in</a><a class="navbtn" href="#download">Download</a></nav>
 </header>
 
@@ -23,11 +27,11 @@
     <h1>Play Minecraft with more FPS.</h1>
     <p class="lede">Flow is a Minecraft launcher that tunes your game every time you launch it, then measures the result so you can see what changed.</p>
     <div class="cta">
-      <a class="btn primary" href="download/Flow-Client-Setup.exe">Download for Windows <small>free</small></a>
+      <a class="btn primary" href="download/Flow-Client-Setup.exe" download>Download for Windows <small>free</small></a>
       <a class="btn" href="#performance">How it works</a>
     </div>
     <p class="fine">Free. Windows 10 and 11.</p>
-    <figure class="shot hero-shot rv"><img src="img/app-home.jpg" alt="The Flow Client home screen" width="2560" height="1600"></figure>
+    <figure class="shot hero-shot rv"><img src="img/app-home.jpg" alt="The Flow Client home screen" width="2560" height="1600" fetchpriority="high" decoding="async"></figure>
   </section>
 
   <section id="performance" class="wrap split">
@@ -49,15 +53,13 @@
 
   <section class="wrap">
     <div class="bench2 rv">
-      <h2>Steady when you move</h2>
-      <p class="bl">Same PC, same mods, same settings. We played the same way in the Modrinth App and in Flow, three runs each, and wrote down the lowest FPS we saw while moving and jumping.</p>
+      <h2>Measure it on your PC</h2>
+      <p class="bl">Every PC is different, so we do not ask you to trust our numbers. Flow's built-in benchmark plays your own world twice, once with stock settings and once with Flow, and shows both side by side.</p>
       <div class="bt">
-        <div class="br bh"><span></span><span>Run 1</span><span>Run 2</span><span>Run 3</span></div>
-        <div class="br hi"><span>Flow</span><b>450</b><b>550</b><b>540</b></div>
-        <div class="br"><span>Modrinth App</span><b>250</b><b>360</b><b>490</b></div>
+        <div class="br bh"><span></span><span>Stock</span><span>With Flow</span></div>
+        <div class="br hi"><span>Your FPS</span><b>?</b><b>?</b></div>
       </div>
-      <p class="bn">Lowest FPS seen while moving and jumping (about, read from the in-game screen). Standing still, both ran about the same, roughly 500 to 700 FPS.</p>
-      <p class="bf">Tested against the Modrinth App with the same performance mods on one PC (RTX 2060, Minecraft 26.2). Numbers were read by eye, not a lab test, and results change from PC to PC, which is why Flow can measure yours.</p>
+      <p class="bn">Gains depend on your PC, your version and your mods. Some setups see a lot, some very little. The benchmark tells you which.</p>
     </div>
   </section>
 
@@ -70,6 +72,7 @@
       <div><dt>Import your packs</dt><dd>Bring in .mrpack files or an existing Modrinth App instance.</dd></div>
       <div><dt>Skins in 3D</dt><dd>Spin your skin, watch it walk, import any skin file, and put it on your account.</dd></div>
       <div><dt>Light and dark</dt><dd>Switch with one click, or follow Windows.</dd></div>
+      <div><dt>Share an instance</dt><dd>Send a friend one link and Flow downloads your whole mod list for them.</dd></div>
       <div><dt>The Flow tag</dt><dd>Your Flow emblem next to your name in game. One switch turns it off.</dd></div>
     </dl>
   </section>
@@ -92,15 +95,14 @@
 
   <section id="download" class="wrap narrow dlbox rv">
     <h2>Get Flow</h2>
-    <p>Flow is in early access. Download the installer, run it, and follow the steps. It installs for your user account, with no admin password needed.</p>
-    <div class="cta"><a class="btn primary" href="download/Flow-Client-Setup.exe">Download for Windows <small>about 99 MB</small></a><span class="btn off">macOS <small>later</small></span></div>
+    <p>Download the installer and run it. It installs for your user account, with no admin password needed.</p>
+    <div class="cta"><a class="btn primary" href="download/Flow-Client-Setup.exe" download>Download for Windows <small>about 99 MB</small></a><span class="btn off">macOS <small>later</small></span></div>
     <p class="smallnote">Windows 10 and 11, 64-bit. Flow is new and not code-signed yet, so Windows may show a blue "Windows protected your PC" box. Click <b>More info</b>, then <b>Run anyway</b>.</p>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <p class="xmas">Happy holidays from Flow. Thanks for playing with us this year.</p>
     <p><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a></p>
     <p class="legal">Flow Client is not made by or affiliated with Mojang Studios, Microsoft or Minecraft. Minecraft is a trademark of Mojang Studios.</p>
   </div>
